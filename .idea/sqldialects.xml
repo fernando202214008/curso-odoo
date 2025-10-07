@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/enterprise/account_avatax/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/account_online_synchronization/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_bpost/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_dhl/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_dhl_rest/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_easypost/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_envia/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_fedex/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_fedex_rest/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_sendcloud/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_shiprocket/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_starshipit/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_ups/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_ups_rest/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_usps/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/delivery_usps_rest/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/hr_recruitment_integration_monster/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/iap_extract/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_ar_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_be_codabox/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_be_hr_payroll/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_br_avatax/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_cl_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_co_dian/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_co_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_de_pos_cert/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_ec_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_employment_hero/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_ke_edi_oscu/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_mx_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_pe_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_pe_edi_stock/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_uk_hmrc/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_uk_reports/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/l10n_uy_edi/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/mail_mobile/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/pos_pricer/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/pos_tyro/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/pos_urban_piper/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/product_barcodelookup/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/sale_amazon/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/sale_shopee/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/social_facebook/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/social_instagram/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/social_linkedin/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/social_push_notifications/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/social_twitter/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/social_youtube/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/voip/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/web_map/data/neutralize.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/enterprise/whatsapp/data/neutralize.sql" dialect="GenericSQL" />
+  </component>
+</project>
